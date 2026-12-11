@@ -6,7 +6,9 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
 
-Run `ng serve --proxy-config src/proxy.conf.local.json -c local` for a lcoal server that point on config.local.json  
+Run `ng serve --proxy-config src/proxy.conf.local.json -c local` for a lcoal server that point on config.local.json 
+
+Run `docker-compose up --build -d` for a docker server that point on config.docker.json 
 
 ## Code scaffolding
 

@@ -84,6 +84,20 @@
                   "with": "src/environments/environment.local.ts"
                 }
               ]
+            },
+            "docker": {
+              "budgets": [
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "6kb"
+                }
+              ],
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/environment.docker.ts"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -99,6 +113,9 @@
             },
             "dev": {
               "buildTarget": "dvdtheque-frontend-mat:build:dev"
+            },
+            "docker": {
+              "buildTarget": "dvdtheque-frontend-mat:build:docker"
             }
           },
           "defaultConfiguration": "local"
